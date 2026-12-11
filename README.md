@@ -7,9 +7,15 @@ A full-stack **e-commerce web application** built with a **React (Vite)** fronte
 
 ## Screenshots
 
- ![ Screenshots1](screenshots/img1.) 
-  ![ Screenshots1](screenshots/img2.) 
-
+![ Screenshots1](screenshots/img1.png) 
+![ Screenshots2](screenshots/img2.png) 
+![ Screenshots3](screenshots/img4.png) 
+![ Screenshots4](screenshots/img5.png) 
+![ Screenshots5](screenshots/img6.png) 
+![ Screenshots6](screenshots/img7.png) 
+![ Screenshots7](screenshots/img8.png) 
+![ Screenshots8](screenshots/img9.png)
+                
 
 
 
